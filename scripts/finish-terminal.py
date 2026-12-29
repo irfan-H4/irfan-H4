@@ -17,17 +17,20 @@ css = (f'.{reel}{{transform:translateX({final}px)}}.avatarPhotoReveal{{opacity:1
        '@keyframes cursorBlink{50%{opacity:0}}#b rect{animation:cursorBlink 1s step-end infinite}'
        f'@media(prefers-reduced-motion:reduce){{.{reel},.avatarPhotoReveal,#b rect{{animation:none!important}}}}')
 svg = svg[:svg.rindex('</svg>')] + '<style>' + css + '</style></svg>\n'
-# Reuse the original pixel skyline as a small terminal background detail.
+# Reuse the original pixel skyline behind the full transcript.
 scene = Path(__file__).with_name("roof-scene.svg").read_bytes()
 def scene_image(data):
     encoded = base64.b64encode(data).decode("ascii")
-    return f'<image x="566" y="40" width="264" height="157" href="data:image/svg+xml;base64,{encoded}"/>'
+    return f'<image x="0" y="0" width="{w}" height="{h}" preserveAspectRatio="xMaxYMid slice" opacity=".48" href="data:image/svg+xml;base64,{encoded}"/>'
 
 for old, new in {"rgb(255,121,198)": "#67ff96", "rgb(139,233,253)": "#99c7ad",
                  "rgb(80,250,123)": "#67ff96", "rgb(241,250,140)": "#abffd0",
                  "#ff5f58": "#67ff96", "#ffbd2e": "#388e65", "#18c132": "#225139"}.items():
     svg = svg.replace(old, new)
-svg = svg.replace('</svg>\n', scene_image(scene) + '</svg>\n')
+# The outer rectangle supplies the base colour; the inner canvas must be clear.
+svg = re.sub(r'(<rect[^>]*class="a")', lambda m: m[0] if m.start() == svg.index('<rect') else m[0] + ' fill-opacity="0"', svg)
+background_end = svg.index('</rect>') + len('</rect>')
+svg = svg[:background_end] + scene_image(scene) + svg[background_end:]
 ET.fromstring(svg)
 p.write_text(svg)
 

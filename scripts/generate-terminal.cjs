@@ -51,6 +51,11 @@ async function main() {
   const avatar = new URL(user.avatar_url);
   avatar.searchParams.set('s','256');
   stats.avatarUrl = avatar.href;
+  const addCommand = TerminalService.prototype.addCommand;
+  TerminalService.prototype.addCommand = function(...args) {
+    if (this.getElapsedTime() > 0) this.record('\r\n');
+    return addCommand.apply(this, args);
+  };
   const originalRender = TerminalService.prototype.render;
   TerminalService.prototype.render = function() {
     this.wait(6);
