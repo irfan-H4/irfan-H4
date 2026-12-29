@@ -9,11 +9,5 @@ Miso has root access. I have the logs.
 
 <img src="./assets/skills.svg" width="100%" alt="My toolkit includes Python, FastAPI, OpenCV, PyTorch, RAG, LangGraph, Bedrock, MLflow, DVC, Docker, Kafka, MySQL, AWS and Kubernetes." />
 
-<details>
-<summary><code>$ sudo cat /var/log/miso.log</code> &nbsp; One unread incident</summary>
-
-
-
-</details>
 
 **`$ connect`**  ·  [LinkedIn](https://www.linkedin.com/in/mohamedirfan03)  ·  [Email](mailto:irfanmohd.biz@gmail.com)  ·  [LeetCode](https://leetcode.com/u/irf33/)  ·  [How I built Kumari Kavalan](https://medium.com/@irfanmohd03/kumari-kavalan-building-a-next-generation-public-safety-kiosk-system-d696c63ae1e4)
