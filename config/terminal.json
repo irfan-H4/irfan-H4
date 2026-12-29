@@ -1,0 +1,11 @@
+{
+  "theme": "dracula",
+  "headerStyle": "mac",
+  "hostname": "github.com",
+  "typingSpeed": 100,
+  "sourceType": "user",
+  "target": "irfan-H4",
+  "displayName": "Mohamed Irfan Arshad A",
+  "art": "photo",
+  "commands": ["whoami", "neofetch", "languages", "uptime"]
+}

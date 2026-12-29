@@ -1,29 +1,13 @@
-<img src="./assets/night.svg" width="100%" alt="Irfan, AI engineer at CapeStart in Nagercoil. Miso the pixel cat watches the city from a rooftop." />
+<p align="center"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/banner-still.svg"><img src="assets/banner.svg" width="100%" alt="IRFAN · AI ENGINEER · LANGUAGE / VISION / INTELLIGENCE"></picture></p>
 
-**Hey there, I’m Irfan.** I build AI systems for language and computer vision. I like the part where a model leaves the notebook and has to handle a file nobody expected.
+<p align="center"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/terminal-still.svg"><img src="assets/terminal.svg" width="100%" alt="Animated GitHub terminal for Mohamed Irfan Arshad A: whoami, neofetch, languages and uptime."></picture></p>
 
-Miso has root access. I have the logs.
+<p align="center"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/status-still.svg"><img src="assets/status.svg" width="100%" alt="STATUS.EXE · IRFAN · AI ENGINEER · NAGERCOIL, IN · Miso the cat. ONLINE and XP are decorative."></picture></p>
 
-### `$ ls ~/projects`
-
-| Project | What’s inside |
-| :--- | :--- |
-| [Kumari Kavalan](https://github.com/irfan-H4/kumari-kavalan) | A public kiosk that connects residents with the district police in six languages. |
-| [Virtual background](https://github.com/irfan-H4/virtual-background-removal-OpenCV) | An OpenCV experiment in separating a subject from the background. |
-| [Shelf monitor](https://github.com/irfan-H4/retail-shelf-inventory-monitoring) | A computer vision project for monitoring stock on retail shelves. |
-
-<img src="./assets/skills.svg" width="100%" alt="My toolkit includes Python, FastAPI, OpenCV, PyTorch, RAG, LangGraph, Bedrock, MLflow, DVC, Docker, Kafka, MySQL, AWS and Kubernetes." />
-
-<details>
-<summary><code>$ sudo cat /var/log/miso.log</code> &nbsp; One unread incident</summary>
-
-```console
-02:13  motion detected on desk
-02:13  classifier: cat (99.9%)
-02:14  root changed the label to "senior engineer"
-02:15  retraining paused pending human review
-```
-
-</details>
-
-**`$ connect`**  ·  [LinkedIn](https://www.linkedin.com/in/mohamedirfan03)  ·  [Email](mailto:irfanmohd.biz@gmail.com)  ·  [LeetCode](https://leetcode.com/u/irf33/)  ·  [How I built Kumari Kavalan](https://medium.com/@irfanmohd03/kumari-kavalan-building-a-next-generation-public-safety-kiosk-system-d696c63ae1e4)
+<p align="center"><code>$ connect</code><br>
+<a href="https://www.linkedin.com/in/mohamedirfan03"><img src="assets/icons/linkedin.svg" alt="LinkedIn"></a>
+<a href="mailto:irfanmohd.biz@gmail.com"><img src="assets/icons/email.svg" alt="Email"></a>
+<a href="https://leetcode.com/u/irf33/"><img src="assets/icons/leetcode.svg" alt="LeetCode"></a>
+<a href="https://medium.com/@irfanmohd03"><img src="assets/icons/medium.svg" alt="Medium"></a>
+<a href="https://github.com/irfan-H4"><img src="assets/icons/github.svg" alt="GitHub"></a>
+</p>
