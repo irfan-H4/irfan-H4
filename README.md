@@ -17,11 +17,6 @@
       <td width="8%" align="center" valign="middle"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/numpy/numpy-original.svg" alt="NumPy" title="NumPy" width="40" height="40"></td>
       <td rowspan="6" width="28%" align="center" valign="middle">
         <img src="./assets/stack-robot.svg" alt="Miso Bot thinking" width="160">
-        <details>
-          <summary><code>Ask Miso</code></summary>
-          <p><strong>What are you testing?</strong></p>
-          <p>Whether a cat counts as a keyboard shortcut. So far, it opens everything.</p>
-        </details>
       </td>
     </tr>
     <tr>
@@ -92,4 +87,4 @@
 
 ## Connect
 
-[Instagram](https://www.instagram.com/_irf3nx/) · [LinkedIn](https://www.linkedin.com/in/mohamedirfan03) · [Medium](https://medium.com/@irfanmohd03) · [Email](mailto:irfanmohd.biz@gmail.com) · [LeetCode](https://leetcode.com/u/irf33/)
+[![Instagram](assets/icons/instagram.svg)](https://www.instagram.com/_irf3nx/) · [![LinkedIn](assets/icons/linkedin.svg)](https://www.linkedin.com/in/mohamedirfan03) · [![Medium](assets/icons/medium.svg)](https://medium.com/@irfanmohd03) · [![Email](assets/icons/email.svg)](mailto:irfanmohd.biz@gmail.com) · [![LeetCode](assets/icons/leetcode.svg)](https://leetcode.com/u/irf33/)
