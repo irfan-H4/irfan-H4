@@ -8,7 +8,10 @@
   "art": "photo",
   "commands": [
     "neofetch",
-    "languages",
+    "skills",
     "uptime"
-  ]
+  ],
+  "customCommands": {
+    "skills": "GenAI       RAG, embeddings, reranking, LangGraph\nLLM ops     Data labeling with Amazon Bedrock and Claude\nVision      OpenCV, synthetic image generation, OCR\nML          Python, scikit-learn, drift detection and retraining\nMLOps       MLflow, DVC, Docker, Kubernetes on AWS EKS"
+  }
 }

@@ -8,7 +8,6 @@ const config = require('../config/terminal.json');
 const engine = path.resolve(process.env.ENGINE_DIR, 'dist/src');
 const {TerminalGeneratorEngine} = require(engine + '/services/TerminalGeneratorEngine');
 const {TerminalService} = require(engine + '/services/TerminalService');
-const {GitHubService} = require(engine + '/services/GitHubService');
 
 function api(endpoint, ...args) {
   return JSON.parse(execFileSync('gh', ['api', '--hostname', 'github.com', endpoint, ...args], {encoding:'utf8', maxBuffer:32e6}));
@@ -43,13 +42,12 @@ async function main() {
   assert.equal(repos.length,count(user.public_repos));
   for(const repo of repos) {
     assert.equal(repo.private,false);
-    assert(repo.language === null || typeof repo.language === 'string');
   }
   assert.equal(new URL(user.avatar_url).hostname,'avatars.githubusercontent.com');
   const stats = {name:user.login,
     repoCount:repos.length, gistCount:count(user.public_gists), followersCount:count(user.followers),
     totalStars:repos.reduce((sum,r)=>sum+count(r.stargazers_count),0), prCount:authored('pr'), issueCount:authored('issue'),
-    uptime:accountAge(user.created_at), languages:new GitHubService(user.login).calculateLanguages(repos)};
+    uptime:accountAge(user.created_at)};
   const avatar = new URL(user.avatar_url);
   avatar.searchParams.set('s','256');
   stats.avatarUrl = avatar.href;
