@@ -1,8 +1,10 @@
 <p align="center"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/banner-still.svg"><img src="assets/banner.svg" width="100%" alt="IRFAN · AI ENGINEER · LANGUAGE / VISION / INTELLIGENCE"></picture></p>
 
-<p align="center"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/terminal-still.svg"><img src="assets/terminal.svg" width="100%" alt="Animated GitHub terminal for Mohamed Irfan Arshad A: whoami, neofetch, languages and uptime."></picture></p>
+
 
 <p align="center"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/status-still.svg"><img src="assets/status.svg" width="100%" alt="STATUS.EXE · IRFAN · AI ENGINEER · NAGERCOIL, IN · Miso the cat. ONLINE and XP are decorative."></picture></p>
+
+<p align="center"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/terminal-still.svg"><img src="assets/terminal.svg" width="100%" alt="Animated GitHub terminal for Mohamed Irfan Arshad A: whoami, neofetch, languages and uptime."></picture></p>
 
 <p align="center"><code>$ connect</code><br>
 <a href="https://www.linkedin.com/in/mohamedirfan03"><img src="assets/icons/linkedin.svg" alt="LinkedIn"></a>
