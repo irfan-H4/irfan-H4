@@ -30,7 +30,28 @@ for old, new in {"rgb(255,121,198)": "#67ff96", "rgb(139,233,253)": "#99c7ad",
 # The outer rectangle supplies the base colour; the inner canvas must be clear.
 svg = re.sub(r'(<rect[^>]*class="a")', lambda m: m[0] if m.start() == svg.index('<rect') else m[0] + ' fill-opacity="0"', svg)
 background_end = svg.index('</rect>') + len('</rect>')
-svg = svg[:background_end] + scene_image(scene) + svg[background_end:]
+# Animate in the outer SVG clock so motion works inside GitHub's image elements.
+sky_motion = """
+<svg x="0" y="0" width="100%" height="30%" viewBox="0 0 840 210" preserveAspectRatio="none" aria-hidden="true">
+  <style>
+    @keyframes glimmer{0%,100%{opacity:.18}50%{opacity:.86}}
+    @keyframes meteor{0%,74%,100%{opacity:0}75%{opacity:.75;transform:translate(0,0)}81%{opacity:0;transform:translate(-105px,38px)}}
+    @keyframes satellite{0%{transform:translate(0,0);opacity:0}15%,75%{opacity:.6}100%{transform:translate(210px,-16px);opacity:0}}
+  </style>
+  <g fill="#c8ffe3">
+    <path d="M590 55h2v3h3v2h-3v3h-2v-3h-3v-2h3z" style="animation:glimmer 4.7s ease-in-out infinite"/>
+    <path d="M728 95h2v3h3v2h-3v3h-2v-3h-3v-2h3z" style="animation:glimmer 6.1s -2s ease-in-out infinite"/>
+    <circle cx="402" cy="67" r="1.5" style="animation:glimmer 5.3s -1s infinite"/>
+    <circle cx="370" cy="38" r="1.5" opacity="0" style="animation:satellite 24s linear infinite"/>
+  </g>
+  <g stroke="#a4fbd8" stroke-linecap="round" opacity="0" style="animation:meteor 13s -4s linear infinite">
+    <path d="M746 46l18 -7" opacity=".4"/><path d="M746 46l5 -2" stroke-width="2"/>
+  </g>
+  <g stroke="#96e7c8" opacity="0" style="animation:meteor 19s -5s linear infinite">
+    <path d="M548 29l14 -5" opacity=".55"/><circle cx="548" cy="29" r="1" fill="#deffef"/>
+  </g>
+</svg>"""
+svg = svg[:background_end] + scene_image(scene) + sky_motion + svg[background_end:]
 ET.fromstring(svg)
 p.write_text(svg)
 
@@ -38,14 +59,14 @@ p.write_text(svg)
 ET.register_namespace("", "http://www.w3.org/2000/svg")
 ET.register_namespace("xlink", "http://www.w3.org/1999/xlink")
 static_scene = re.sub(rb'animation:[^;"\}]+', b'animation:none', scene)
-root = ET.fromstring(svg.replace(scene_image(scene), scene_image(static_scene)))
+root = ET.fromstring(svg.replace(scene_image(scene), scene_image(static_scene)).replace(sky_motion, ""))
 group = next(g for g in root.iter() if g.get("class") == reel)
 strip = group[0]
 last = next(frame for frame in strip if frame.get("x") == str(-int(final)))
 group.clear()
 last.set("x", "0")
 group.append(last)
-css_base = re.search(r'<style>(.*?)\.' + reel + r'\{animation-duration:', svg, re.S)[1]
+css_base = re.search(r'<style>([^<]*?)\.' + reel + r'\{animation-duration:', svg, re.S)[1]
 for parent in root.iter():
     for child in list(parent):
         if child.tag.endswith("}style"):
