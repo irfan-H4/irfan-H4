@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="210" height="270" viewBox="0 0 210 270">
+<title>Miso Bot is thinking</title>
+<style>
+@keyframes blink{94%,98%{transform:scaleY(.15)}}
+@keyframes antenna{50%{transform:rotate(13deg)}}
+.antenna{transform-origin:105px 90px;animation:antenna 3s ease-in-out infinite}
+@keyframes think{50%{opacity:.2}}
+.eye{transform-origin:center;transform-box:fill-box;animation:blink 4s infinite}
+.dot{animation:think 1.4s infinite}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<rect x="1" y="1" width="208" height="268" rx="14" fill="#09130f" stroke="#286044"/>
+<g font-family="monospace" fill="#75fbaa" text-anchor="middle">
+<text x="105" y="34" font-size="15">MISO BOT</text>
+<text x="105" y="216" font-size="13">Thinking…</text>
+</g>
+<g stroke="#53dc92" stroke-width="3" fill="#102d21">
+<g class="antenna"><path d="M105 90V68"/><circle cx="105" cy="64" r="5" fill="#75fbaa"/></g>
+<rect x="32" y="118" width="18" height="28" rx="6"/><rect x="160" y="118" width="18" height="28" rx="6"/>
+<rect x="47" y="88" width="116" height="87" rx="19"/><rect x="59" y="103" width="92" height="51" rx="12" fill="#071812"/>
+</g>
+<g fill="#75fbaa"><rect class="eye" x="77" y="118" width="12" height="16" rx="4"/><rect class="eye" x="121" y="118" width="12" height="16" rx="4"/><path d="M98 140q7 8 14 0" stroke="#75fbaa" fill="none" stroke-width="2"/>
+<circle class="dot" cx="90" cy="238" r="3"/><circle class="dot" cx="105" cy="238" r="3" style="animation-delay:.25s"/><circle class="dot" cx="120" cy="238" r="3" style="animation-delay:.5s"/></g>
+</svg>
