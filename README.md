@@ -22,6 +22,6 @@
 
 [![GitHub profile trophies for irfan-H4](https://github-profile-trophy-unserori.vercel.app/?username=irfan-H4&theme=matrix&column=4&no-bg=true&no-frame=true)](https://github.com/ryo-ma/github-profile-trophy)
 
-## ✍️ Random Dev Quote
+## ✍️ Dev Quote
 
 ![Random developer quote](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark)
