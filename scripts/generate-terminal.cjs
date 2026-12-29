@@ -46,7 +46,7 @@ async function main() {
     assert(repo.language === null || typeof repo.language === 'string');
   }
   assert.equal(new URL(user.avatar_url).hostname,'avatars.githubusercontent.com');
-  const stats = {name:config.displayName,
+  const stats = {name:user.login,
     repoCount:repos.length, gistCount:count(user.public_gists), followersCount:count(user.followers),
     totalStars:repos.reduce((sum,r)=>sum+count(r.stargazers_count),0), prCount:authored('pr'), issueCount:authored('issue'),
     uptime:accountAge(user.created_at), languages:new GitHubService(user.login).calculateLanguages(repos)};
