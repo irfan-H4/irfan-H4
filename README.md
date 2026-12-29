@@ -87,4 +87,10 @@
 
 ## Connect
 
-[![Instagram](assets/icons/instagram.svg)](https://www.instagram.com/_irf3nx/) · [![LinkedIn](assets/icons/linkedin.svg)](https://www.linkedin.com/in/mohamedirfan03) · [![Medium](assets/icons/medium.svg)](https://medium.com/@irfanmohd03) · [![Email](assets/icons/email.svg)](mailto:irfanmohd.biz@gmail.com) · [![LeetCode](assets/icons/leetcode.svg)](https://leetcode.com/u/irf33/)
+<p align="center">
+  <a href="https://www.instagram.com/_irf3nx/"><img src="assets/icons/instagram.svg" alt="Instagram"></a>
+  <a href="https://www.linkedin.com/in/mohamedirfan03"><img src="assets/icons/linkedin.svg" alt="LinkedIn"></a>
+  <a href="https://medium.com/@irfanmohd03"><img src="assets/icons/medium.svg" alt="Medium"></a>
+  <a href="mailto:irfanmohd.biz@gmail.com"><img src="assets/icons/email.svg" alt="Email"></a>
+  <a href="https://leetcode.com/u/irf33/"><img src="assets/icons/leetcode.svg" alt="LeetCode"></a>
+</p>
