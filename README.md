@@ -3,7 +3,7 @@
 
 ## Tech Stack
 
-<table width="110%">
+<table width="100%">
   <tbody>
     <tr>
       <td width="8%" align="center" valign="middle"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" alt="Python" title="Python" width="40" height="40"></td>
