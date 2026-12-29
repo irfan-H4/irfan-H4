@@ -25,3 +25,8 @@
 ## ✍️ Dev Quote
 
 ![Random developer quote](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark)
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/snake-dark.svg">
+  <img src="assets/snake.svg" width="100%" alt="Animated snake eating squares from Irfan's GitHub contribution grid">
+</picture>
