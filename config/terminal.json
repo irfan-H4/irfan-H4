@@ -1,5 +1,5 @@
 {
-  "theme": "dracula",
+  "theme": "custom",
   "headerStyle": "mac",
   "hostname": "github.com",
   "typingSpeed": 100,
@@ -7,11 +7,21 @@
   "target": "irfan-H4",
   "art": "photo",
   "commands": [
-    "neofetch",
+    "whoami",
+    "ls ~/projects",
     "skills",
+    "neofetch",
     "uptime"
   ],
   "customCommands": {
-    "skills": "GenAI       RAG, embeddings, reranking, LangGraph\nLLM ops     Data labeling with Amazon Bedrock and Claude\nVision      OpenCV, synthetic image generation, OCR\nML          Python, scikit-learn, drift detection and retraining\nMLOps       MLflow, DVC, Docker, Kubernetes on AWS EKS"
-  }
+    "skills": "GenAI       RAG, embeddings, reranking, LangGraph\nLLM ops     Data labeling with Amazon Bedrock and Claude\nVision      OpenCV, synthetic image generation, OCR\nML          Python, scikit-learn, drift detection and retraining\nMLOps       MLflow, DVC, Docker, Kubernetes on AWS EKS",
+    "ls ~/projects": "Kumari Kavalan\nA six-language kiosk connecting residents\nwith district police."
+  },
+  "customTheme": {
+    "background": "#050b09",
+    "foreground": "#e1ffec",
+    "cursor": "#67ff96",
+    "accent": "#99c7ad"
+  },
+  "intro": "I'm Irfan. I build language and vision AI."
 }

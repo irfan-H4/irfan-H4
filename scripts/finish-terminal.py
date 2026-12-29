@@ -1,5 +1,6 @@
 """Validate the renderer output before it can replace the previous snapshot."""
 from pathlib import Path
+import base64
 import sys
 from xml.etree import ElementTree as ET
 p = Path(sys.argv[1])
@@ -16,13 +17,25 @@ css = (f'.{reel}{{transform:translateX({final}px)}}.avatarPhotoReveal{{opacity:1
        '@keyframes cursorBlink{50%{opacity:0}}#b rect{animation:cursorBlink 1s step-end infinite}'
        f'@media(prefers-reduced-motion:reduce){{.{reel},.avatarPhotoReveal,#b rect{{animation:none!important}}}}')
 svg = svg[:svg.rindex('</svg>')] + '<style>' + css + '</style></svg>\n'
+# Reuse the original pixel skyline as a small terminal background detail.
+scene = Path(__file__).with_name("roof-scene.svg").read_bytes()
+def scene_image(data):
+    encoded = base64.b64encode(data).decode("ascii")
+    return f'<image x="566" y="40" width="264" height="157" href="data:image/svg+xml;base64,{encoded}"/>'
+
+for old, new in {"rgb(255,121,198)": "#67ff96", "rgb(139,233,253)": "#99c7ad",
+                 "rgb(80,250,123)": "#67ff96", "rgb(241,250,140)": "#abffd0",
+                 "#ff5f58": "#67ff96", "#ffbd2e": "#388e65", "#18c132": "#225139"}.items():
+    svg = svg.replace(old, new)
+svg = svg.replace('</svg>\n', scene_image(scene) + '</svg>\n')
 ET.fromstring(svg)
 p.write_text(svg)
 
 # Preserve the completed transcript as a small single-frame image for reduced motion.
 ET.register_namespace("", "http://www.w3.org/2000/svg")
 ET.register_namespace("xlink", "http://www.w3.org/1999/xlink")
-root = ET.fromstring(svg)
+static_scene = re.sub(rb'animation:[^;"\}]+', b'animation:none', scene)
+root = ET.fromstring(svg.replace(scene_image(scene), scene_image(static_scene)))
 group = next(g for g in root.iter() if g.get("class") == reel)
 strip = group[0]
 last = next(frame for frame in strip if frame.get("x") == str(-int(final)))

@@ -44,7 +44,7 @@ async function main() {
     assert.equal(repo.private,false);
   }
   assert.equal(new URL(user.avatar_url).hostname,'avatars.githubusercontent.com');
-  const stats = {name:user.login,
+  const stats = {name:config.intro,
     repoCount:repos.length, gistCount:count(user.public_gists), followersCount:count(user.followers),
     totalStars:repos.reduce((sum,r)=>sum+count(r.stargazers_count),0), prCount:authored('pr'), issueCount:authored('issue'),
     uptime:accountAge(user.created_at)};
